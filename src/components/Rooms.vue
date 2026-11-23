@@ -10,23 +10,25 @@ const fromDate = ref("");
 
 <template>
     <div class="d-flex">
-        <div>
-            <label class="form-label">Érkezés</label>
-            <input v-model="fromDate" type="date" class="form-control">
-        </div>
-        <div class="mx-5">
-            <label class="form-label">Távozás</label>
-            <input v-model="toDate" type="date" class="form-control">
-        </div>
-        <div>
-            <label class="form-label">Szobatípus</label>
-            <select v-model="roomType" class="form-select">
-                <option selected value="0">Mindegyik</option>
-                <option value="1">Egyágyas</option>
-                <option value="2">Kétágyas</option>
-                <option value="3">Lakosztály</option>
-            </select>
-        </div>
+        <form>
+            <div>
+                <label class="form-label">Érkezés</label>
+                <input v-model="fromDate" type="date" class="form-control">
+            </div>
+            <div class="mx-5">
+                <label class="form-label">Távozás</label>
+                <input v-model="toDate" type="date" class="form-control">
+            </div>
+            <div>
+                <label class="form-label">Szobatípus</label>
+                <select v-model="roomType" class="form-select">
+                    <option selected value="0">Mindegyik</option>
+                    <option value="1">Egyágyas</option>
+                    <option value="2">Kétágyas</option>
+                    <option value="3">Lakosztály</option>
+                </select>
+            </div>
+        </form>
     </div>
 
     <div class="d-flex flex-wrap my-5">
@@ -45,10 +47,11 @@ const fromDate = ref("");
 </template>
 
 <style scoped>
-p{
+p {
     font-size: 15px;
 }
-.card-text{
+
+.card-text {
     color: #ffa500;
     text-transform: uppercase;
 }
