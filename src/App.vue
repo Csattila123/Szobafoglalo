@@ -17,11 +17,11 @@ import Rooms from './components/Rooms.vue';
 			<Rooms />
 		</div>
 
-		<div class="container">
+		<div class="container my-5">
 			<ReservationForm />
 		</div>
 
-		<div class="container">
+		<div class="container mt-5">
 			<h2>Aktív foglalások</h2>
 			<Reservations />
 		</div>
