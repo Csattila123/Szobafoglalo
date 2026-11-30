@@ -28,7 +28,7 @@ import Rooms from './components/Rooms.vue';
 	</main>
 	<footer>
 		<div class="container">
-			<div class="d-flex justify-content-between">
+			<div class="d-flex flex-wrap justify-content-between">
 				<p class="m-0">&copy; 2026 Hotel</p>
 				<p class="m-0">Recepciós foglaláskezelő</p>
 			</div>

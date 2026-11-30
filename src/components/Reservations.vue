@@ -3,7 +3,7 @@
 </script>
 
 <template>
-    <div class="d-flex justify-content-between mb-4">
+    <div class="d-flex flex-wrap justify-content-between mb-4">
         <p>Érkezési dátum szerint rendezve.</p>
         <input type="text" class="form-control w-50" placeholder="Keresés vendégnév alapján">
     </div>

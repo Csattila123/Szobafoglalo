@@ -31,8 +31,8 @@ const toDate = ref("");
                     <label class="form-label">Vendég neve</label>
                     <input v-model="name" type="text" class="form-control">
                 </div>
-                <div class="d-flex justify-content-between my-3">
-                    <div>
+                <div class="d-flex flex-wrap justify-content-between my-3">
+                    <div class="mb-3">
                         <label class="form-label">Szobatípus</label>
                         <select v-model="room" class="form-select">
                             <option selected value="0">Válasszon szobát</option>
@@ -46,12 +46,12 @@ const toDate = ref("");
                     </div>
                 </div>
 
-                <div class="d-flex justify-content-between my-3">
-                    <div>
+                <div class="d-flex flex-wrap justify-content-between my-3">
+                    <div class="mb-3">
                         <label class="form-label">Érkezés</label>
                         <input v-model="fromDate" type="date" class="form-control">
                     </div>
-                    <div class="mx-5">
+                    <div>
                         <label class="form-label">Távozás</label>
                         <input v-model="toDate" type="date" class="form-control">
                     </div>
