@@ -10,7 +10,7 @@ import Rooms from './components/Rooms.vue';
 	<header>
 
 	</header>
-	<main>
+	<main class="my-5">
 		<div class="container">
 			<h2>Szobák elérhetősége</h2>
 			<p>Válasszon időszakot a pontos foglaltság megtekintéshez</p>
@@ -27,8 +27,19 @@ import Rooms from './components/Rooms.vue';
 		</div>
 	</main>
 	<footer>
-		<p class="text-center">Minden jog fenntartva!</p>
+		<div class="container">
+			<div class="d-flex justify-content-between">
+				<p class="m-0">&copy; 2026 Hotel</p>
+				<p class="m-0">Recepciós foglaláskezelő</p>
+			</div>
+		</div>
 	</footer>
 </template>
 
-<style scoped></style>
+<style scoped>
+footer {
+	padding: 30px;
+	background-color: #006400;
+	color: #fff;
+}
+</style>
