@@ -38,6 +38,11 @@
 </template>
 
 <style scoped>
+thead th{
+    text-transform: uppercase;
+    font-size: 15px;
+}
+
 .bi{
     cursor: pointer;
     margin: 0px 5px;
@@ -50,10 +55,20 @@
     font-size: 25px;
 }
 
+.bi-pencil:hover{
+    background-color: #add8e6;
+    color: #000;
+}
+
 .bi-trash{
     color: #ff0000;
     border: #ff0000 2px solid;
     padding: 5px;
     font-size: 25px;
+}
+
+.bi-trash:hover{
+    background-color: #ff0000;
+    color: #000;
 }
 </style>
