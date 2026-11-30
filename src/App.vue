@@ -75,6 +75,6 @@ nav a{
 }
 
 nav button{
-	background-color: #fff;
+	background-color: #2E6F40;
 }
 </style>
