@@ -32,6 +32,13 @@ import Rooms from './components/Rooms.vue';
 				</div>
 			</nav>
 		</div>
+
+		<div class="p-5 slider">
+			<div class="container text-white">
+				<p class="smallText"><i class="bi bi-brightness-high-fill"></i> Recepciós munkafelület</p>
+				<h2>Minden foglalás.<br> <span>Egy helyen.</span></h2>
+			</div>
+		</div>
 	</header>
 	<main class="my-5">
 		<div class="container" id="rooms">
@@ -74,7 +81,13 @@ nav a{
 	color: #fff !important
 }
 
-nav button{
+nav button, .slider{
 	background-color: #2E6F40;
+}
+
+.smallText{
+	color: #ffa500;
+	text-transform: uppercase;
+	font-size: 15px;
 }
 </style>
