@@ -8,20 +8,43 @@ import Rooms from './components/Rooms.vue';
 
 <template>
 	<header>
-
+		<div class="navBackground">
+			<nav class="navbar navbar-expand-lg bg-body-tertiary container">
+				<div class="container-fluid">
+					<a class="navbar-brand fs-1" href="#"><i class="bi bi-buildings-fill"></i> Hotel</a>
+					<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+						aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+						<span class="navbar-toggler-icon"></span>
+					</button>
+					<div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+						<ul class="navbar-nav">
+							<li class="nav-item">
+								<a class="nav-link active" href="#rooms">Szobák</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" href="#reservation">Foglalások</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" href="#reservations">Új foglalás</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</nav>
+		</div>
 	</header>
 	<main class="my-5">
-		<div class="container">
+		<div class="container" id="rooms">
 			<h2>Szobák elérhetősége</h2>
 			<p>Válasszon időszakot a pontos foglaltság megtekintéshez</p>
 			<Rooms />
 		</div>
 
-		<div class="container my-5">
+		<div class="container my-5" id="reservation">
 			<ReservationForm />
 		</div>
 
-		<div class="container mt-5">
+		<div class="container mt-5" id="reservations">
 			<h2>Aktív foglalások</h2>
 			<Reservations />
 		</div>
@@ -39,7 +62,19 @@ import Rooms from './components/Rooms.vue';
 <style scoped>
 footer {
 	padding: 30px;
-	background-color: #006400;
+	background-color: #06402B;
 	color: #fff;
+}
+
+.navBackground, nav{
+	background-color: #06402B !important;
+}
+
+nav a{
+	color: #fff !important
+}
+
+nav button{
+	background-color: #fff;
 }
 </style>
