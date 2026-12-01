@@ -58,6 +58,9 @@ const save = () => {
     }
 
     message.value = (id === null ? "Foglalás rögzítve: #" : "Foglalás módosítva: #") + result.booking.getId();
+
+    state.filterCheckOut = result.booking.getCheckOut();
+    state.filterCheckIn = result.booking.getCheckIn();
     state.cancelEdit();
     clear();
     errors.value = [];

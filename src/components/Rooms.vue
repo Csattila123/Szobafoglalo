@@ -1,5 +1,5 @@
 <script setup>
-import { computed } from 'vue';
+import { computed, watch } from 'vue';
 import RoomCard from './RoomCard.vue';
 import { bookingState } from '../state/State.js';
 
@@ -7,6 +7,18 @@ const state = bookingState();
 
 const rooms = computed(() => {
     return state.getRoomsView();
+});
+
+const nextDay = (value) => {
+    const [y, m, d] = value.split("-").map(Number);
+    const date = new Date(y, m - 1, d + 1);
+    return date.getFullYear() + "-" + String(date.getMonth() + 1).padStart(2, "0") + "-" + String(date.getDate()).padStart(2, "0");
+}
+
+watch(() => state.filterCheckIn, (checkIn) => {
+    if (checkIn && state.filterCheckOut && checkIn >= state.filterCheckOut) {
+        state.filterCheckOut = nextDay(checkIn);
+    }
 });
 
 const book = (roomNumber) => {
