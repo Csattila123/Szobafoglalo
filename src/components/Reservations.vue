@@ -36,7 +36,7 @@ const remove = (id) => {
     </div>
 
     <div>
-        <table class="table">
+        <table class="table align-middle">
             <thead>
                 <tr>
                     <th scope="col">Azonosító</th>
@@ -59,9 +59,11 @@ const remove = (id) => {
                     </td>
                     <td>{{ formatDate(booking.getCheckIn()) }} → {{ formatDate(booking.getCheckOut()) }}</td>
                     <td>{{ booking.getGuests() }}</td>
-                    <td class="d-flex">
-                        <i class="bi bi-pencil" title="Szerkesztés" @click="edit(booking.getId())"></i>
-                        <i class="bi bi-trash" title="Törlés" @click="remove(booking.getId())"></i>
+                    <td>
+                        <div class="d-flex">
+                            <i class="bi bi-pencil" title="Szerkesztés" @click="edit(booking.getId())"></i>
+                            <i class="bi bi-trash" title="Törlés" @click="remove(booking.getId())"></i>
+                        </div>
                     </td>
                 </tr>
                 <tr v-if="bookings.length === 0">
