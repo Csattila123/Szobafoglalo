@@ -2,8 +2,6 @@
 import ReservationForm from './components/ReservationForm.vue';
 import Reservations from './components/Reservations.vue';
 import Rooms from './components/Rooms.vue';
-
-
 </script>
 
 <template>
@@ -84,5 +82,32 @@ nav a{
 
 nav button{
 	background-color: #2E6F40;
+}
+
+.slider {
+	background: linear-gradient(180deg, #06402B 0%, #0b5a3c 100%);
+}
+
+.slider h2 {
+	font-size: 3rem;
+	font-weight: 700;
+}
+
+.slider h2 span {
+	color: #ffa500;
+	font-style: italic;
+}
+
+.smallText {
+	color: #ffa500;
+	text-transform: uppercase;
+	font-size: 15px;
+	letter-spacing: 1px;
+}
+
+@media (max-width: 767.98px) {
+	.slider p.w-50 {
+		width: 100% !important;
+	}
 }
 </style>
