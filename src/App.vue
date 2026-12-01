@@ -37,6 +37,7 @@ import Rooms from './components/Rooms.vue';
 			<div class="container text-white">
 				<p class="smallText"><i class="bi bi-brightness-high-fill"></i> Recepciós munkafelület</p>
 				<h2>Minden foglalás.<br> <span>Egy helyen.</span></h2>
+				<p class="w-50">Tekintse át a szobák állapotát, kezelje a vendégek foglalásait gyorsan, és magabiztosan</p>
 			</div>
 		</div>
 	</header>
