@@ -22,22 +22,15 @@ import Rooms from './components/Rooms.vue';
 								<a class="nav-link active" href="#rooms">Szobák</a>
 							</li>
 							<li class="nav-item">
-								<a class="nav-link" href="#reservation">Foglalások</a>
+								<a class="nav-link" href="#reservations">Foglalások</a>
 							</li>
 							<li class="nav-item">
-								<a class="nav-link" href="#reservations">Új foglalás</a>
+								<a class="nav-link" href="#reservation">Új foglalás</a>
 							</li>
 						</ul>
 					</div>
 				</div>
 			</nav>
-		</div>
-
-		<div class="p-5 slider">
-			<div class="container text-white">
-				<p class="smallText"><i class="bi bi-brightness-high-fill"></i> Recepciós munkafelület</p>
-				<h2>Minden foglalás.<br> <span>Egy helyen.</span></h2>
-			</div>
 		</div>
 	</header>
 	<main class="my-5">
@@ -81,13 +74,7 @@ nav a{
 	color: #fff !important
 }
 
-nav button, .slider{
+nav button{
 	background-color: #2E6F40;
-}
-
-.smallText{
-	color: #ffa500;
-	text-transform: uppercase;
-	font-size: 15px;
 }
 </style>

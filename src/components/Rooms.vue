@@ -1,7 +1,7 @@
 <script setup>
 import { computed } from 'vue';
 import RoomCard from './RoomCard.vue';
-import { bookingState } from '../state/state.js';
+import { bookingState } from '../state/State.js';
 
 const state = bookingState();
 
@@ -11,14 +11,13 @@ const rooms = computed(() => {
 
 const book = (roomNumber) => {
     state.startNew(roomNumber);
-    document.getElementById("form")?.scrollIntoView({ behavior: "smooth" });
+    document.getElementById("reservation")?.scrollIntoView({ behavior: "smooth" });
 }
 </script>
 
 <template>
     <section class="border-bottom py-4">
         <div class="container">
-            <h2>Szobák</h2>
             <div class="row g-3 mb-3">
                 <div class="col-md-3">
                     <label class="form-label">Érkezés:</label>
